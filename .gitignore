@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+*.xcuserstate
+
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcworkspace/xcuserdata/
+
+# Build output
+outputs/
+work/
+*.app
+*.dmg
+*.pkg
+*.zip
+
+# Secrets and local configuration
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision
+*.key
+secrets/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp

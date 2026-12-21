@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleDisplayName</key>
+    <string>声浪 TouchBar</string>
+    <key>CFBundleExecutable</key>
+    <string>TouchBarAudioVisualizer</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.soundwave.touchbarvisualizer</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>声浪</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.music</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSMultipleInstancesProhibited</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>声浪需要读取电脑正在播放的系统声音，以在 Touch Bar 上实时显示音频频谱。声音只在本机内存中处理，不会保存或上传。</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>声浪只读取电脑正在播放的系统输出声音来绘制频谱。它不会访问、开启或录制麦克风。</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>全屏模式需要读取 Apple Music 当前歌曲、播放进度和专辑封面，用于显示正在播放卡片与同步歌词。</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>本地音频可视化工具</string>
+</dict>
+</plist>
