@@ -2,6 +2,10 @@
 
 把 Mac 正在播放的声音变成 Touch Bar 和全屏画面上的实时可视化。项目使用原生 Swift、AppKit、Accelerate/vDSP、Core Audio 和 ScreenCaptureKit 构建，不依赖 Electron 或虚拟声卡。
 
+> **我是新手，有 bug 敬请谅解。**
+>
+> 完整播放控制、封面读取和同步歌词目前仅支持 **Apple Music**；其他播放器主要用于系统音频可视化和兼容回退。
+
 ![壁纸回响模式预览](docs/assets/wallpaper-example.png)
 
 ## 功能

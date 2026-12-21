@@ -31,6 +31,11 @@ The 2016 Touch Bar MacBook Pro is limited to macOS 12 by Apple. Native system-ou
 - Physical Touch Bar Controls and brightness restore when the app exits normally.
 - Force-quitting the app can leave system presentation preferences unchanged until the next normal launch or manual system adjustment.
 
+## Supported media player
+
+- Apple Music: full support for playback controls, metadata, artwork, and synchronized lyrics.
+- Other players: system audio visualization remains available; media controls and synchronized lyrics are best-effort and may not work.
+
 ## App distribution
 
 The project uses private frameworks and is suitable for local/ad-hoc distribution. It cannot be submitted to the Mac App Store.

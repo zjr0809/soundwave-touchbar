@@ -10,7 +10,7 @@ SoundWave TouchBar processes audio locally.
 
 ## Music metadata and artwork
 
-Apple Music metadata is read locally through macOS Automation. If a track has no embedded artwork, the app may query the public iTunes Search API using the track title and artist.
+Full playback control, metadata reading, artwork lookup, and synchronized lyrics currently support **Apple Music only**. Apple Music metadata is read locally through macOS Automation. If a track has no embedded artwork, the app may query the public iTunes Search API using the track title and artist.
 
 Lyrics are matched by sending the track title, artist, and query parameters to LRCLIB. Audio and playback progress are not sent.
 
