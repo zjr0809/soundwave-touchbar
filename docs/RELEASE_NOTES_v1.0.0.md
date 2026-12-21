@@ -2,6 +2,8 @@
 
 首个公开版本。
 
+![SoundWave TouchBar 壁纸回响模式](https://raw.githubusercontent.com/zjr0809/soundwave-touchbar/main/docs/assets/wallpaper-example.png)
+
 ## 主要功能
 
 - 跨应用常驻的全宽 Touch Bar 音频可视化
