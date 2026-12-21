@@ -8,6 +8,18 @@
 
 ![壁纸回响模式预览](docs/assets/wallpaper-example.png)
 
+## 直接下载安装
+
+不安装 Xcode 也可以直接使用：
+
+1. 前往 [GitHub Releases](https://github.com/zjr0809/soundwave-touchbar/releases/latest)。
+2. 下载 `SoundWaveTouchBar-macOS-universal.zip`。
+3. 解压并打开 `SoundWaveTouchBar.app`。
+4. 应用采用本地临时签名；如果 macOS 提示无法验证开发者，请右键应用图标并选择“打开”。
+5. 首次运行时允许“系统音频录制”；使用完整播放与歌词功能时允许控制 Apple Music。
+
+发布包同时支持 Apple Silicon 与 Intel，最低要求 macOS 13。
+
 ## 功能
 
 - **16 种实时可视化**：声浪、LED 柱、中心对称、双峰、脉冲、音块矩阵、液态声波、流星频谱、棱镜光带、赛博火焰、音域烟花、回响涟漪、极光帘幕、星河漩涡、声波双螺旋、壁纸回响。
