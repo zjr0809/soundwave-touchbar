@@ -6,6 +6,10 @@
 >
 > 完整播放控制、封面读取和同步歌词目前仅支持 **Apple Music**；其他播放器主要用于系统音频可视化和兼容回退。
 
+[![点击封面观看 SoundWave TouchBar 28 秒宣传视频](https://github.com/zjr0809/soundwave-touchbar/releases/download/v1.0.0/soundwave-touchbar-promo-poster.png)](https://github.com/zjr0809/soundwave-touchbar/releases/download/v1.0.0/soundwave-touchbar-promo.mp4)
+
+🎬 [观看 28 秒宣传视频（1080p）](https://github.com/zjr0809/soundwave-touchbar/releases/download/v1.0.0/soundwave-touchbar-promo.mp4)
+
 ![壁纸回响模式预览](docs/assets/wallpaper-example.png)
 
 ## 直接下载安装
